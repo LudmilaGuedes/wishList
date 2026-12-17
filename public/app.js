@@ -4,6 +4,7 @@
     { id: "beleza", label: "Beleza" },
     { id: "eletronicos", label: "Eletrônicos" },
     { id: "casa", label: "Casa" },
+    { id: "remedios", label: "Remédios" },
     { id: "outros", label: "Outros" },
   ];
   const catLabel = id => (CATS.find(c => c.id === id) || CATS[CATS.length - 1]).label;

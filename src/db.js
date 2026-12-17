@@ -4,7 +4,7 @@
 const fs = require("fs");
 const path = require("path");
 
-const CATEGORIES = ["roupas", "beleza", "eletronicos", "casa", "outros"];
+const CATEGORIES = ["roupas", "beleza", "eletronicos", "casa", "remedios", "outros"];
 const COUNTRIES = ["us", "ca"];
 
 function cleanItem(input) {
