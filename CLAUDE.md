@@ -168,3 +168,6 @@ Ao fim de cada sessão, adicionar aqui um resumo curto (data, o que foi pedido, 
   Korean Shop Brampton C$ 4,99 (busca web). Sem Shoppers/Walmart.ca.
 - Adicionado item 24: Trader Joe's Hair Oil (1 fl oz/29 mL), beleza, só lembrete (vende só na loja física TJ's nos EUA), foto incidecoder, 0 SerpApi.
   EUA: US$ 5,99 aproximado (blogs), sem link. CA: linha "Não vende no Canadá" sem preço — assim a regra de barato impede gastar SerpApi.
+- Adicionado item 25: The Ordinary Hyaluronic Acid 2% + B5 (with Ceramides) 60 mL (o grande), beleza, foto oficial 60 mL, 0 SerpApi.
+  EUA: oficial US$ 17,50; CA: oficial C$ 21,10 (ambos conferidos). Links com `?dwvar_100637_size=60ml` — sem isso a página mostra o 30 mL (US$ 9,90).
+  Preço da variação: `/on/demandware.store/Sites-deciem-us-Site/en_US/Product-Variation?dwvar_100637_size=60ml&pid=100637` (CA: Sites-deciem-Site/en_CA).
