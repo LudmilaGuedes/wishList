@@ -157,3 +157,6 @@ Ao fim de cada sessão, adicionar aqui um resumo curto (data, o que foi pedido, 
   EUA: CVS US$ 9,39 (busca web; CVS/Walmart bloqueiam leitura). Walmart pacote com 2 US$ 16,59 (busca web, não gravado).
   CA: Well.ca C$ 9,29 (conferido), Walmart.ca C$ 7,97 (busca web).
   Depois: EUA + Walmart US$ 5,97 e Target US$ 5,99 (pacote com 1, busca web; Target também bloqueia leitura).
+- Adicionado item 21: L'Oréal Elvive 8 Second Wonder Water Lamellar Rinse-Out 6.8 fl oz/200 mL (UPC 071249408346, versão original), beleza, foto Ulta, 0 SerpApi.
+  EUA: L'Oréal oficial US$ 10,99 e Ulta US$ 11,99 (conferidos); Walmart US$ 10,97 e Target US$ 11,59 (busca web).
+  CA: Shoppers C$ 18,19 preço normal (busca web; promoções vistas de C$ 11,99 a 15,46). lorealparis.ca não mostra preço.
