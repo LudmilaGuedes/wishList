@@ -163,3 +163,6 @@ Ao fim de cada sessão, adicionar aqui um resumo curto (data, o que foi pedido, 
 - Adicionado item 22: L'Oréal EverPure Sulfate Free Glossing 5-Min Lamination Hair Mask 5.1 fl oz/150 mL (UPC 071249689677), beleza, foto Ulta, 0 SerpApi.
   EUA: L'Oréal oficial e Ulta US$ 12,99 (conferidos); Walmart US$ 9,97 ("Mirror Shine Mask") e Target US$ 9,99 (busca web).
   CA: não existe EverPure; equivalente "Hair Expertise Glycolic Gloss 5 Minute Lamination" 200 mL — Walmart.ca C$ 10,97 e Familiprix C$ 11,99 (busca web; Familiprix bloqueia, 403).
+- Adicionado item 23: COSRX Clear Fit Master Patch (18 patches), beleza, foto CDN COSRX, 0 SerpApi.
+  EUA: COSRX oficial US$ 6 (conferido via Shopify .js), Ulta US$ 6 (busca web, só online). CA: Well.ca C$ 5,48 (conferido),
+  Korean Shop Brampton C$ 4,99 (busca web). Sem Shoppers/Walmart.ca.
