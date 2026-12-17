@@ -166,3 +166,5 @@ Ao fim de cada sessão, adicionar aqui um resumo curto (data, o que foi pedido, 
 - Adicionado item 23: COSRX Clear Fit Master Patch (18 patches), beleza, foto CDN COSRX, 0 SerpApi.
   EUA: COSRX oficial US$ 6 (conferido via Shopify .js), Ulta US$ 6 (busca web, só online). CA: Well.ca C$ 5,48 (conferido),
   Korean Shop Brampton C$ 4,99 (busca web). Sem Shoppers/Walmart.ca.
+- Adicionado item 24: Trader Joe's Hair Oil (1 fl oz/29 mL), beleza, só lembrete (vende só na loja física TJ's nos EUA), foto incidecoder, 0 SerpApi.
+  EUA: US$ 5,99 aproximado (blogs), sem link. CA: linha "Não vende no Canadá" sem preço — assim a regra de barato impede gastar SerpApi.
