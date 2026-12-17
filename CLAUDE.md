@@ -145,3 +145,7 @@ Ao fim de cada sessão, adicionar aqui um resumo curto (data, o que foi pedido, 
   na primeira vez, para descobrir o preço. Depois, só conferência grátis pelos links. Código: `isCheap` e `refreshItem` em `src/prices.js`;
   limite ajustável por `SERPAPI_MIN_USD` (padrão 20). Vale para botões, atualização automática e `npm run update-prices`.
   Exceção: busca completa (`?full=1`), usada só ao cadastrar item pelo formulário do site. Testado offline, 0 SerpApi.
+- Adicionado item 18: Kodak Charmera Keychain Digital Camera (KDKRK0601, edição 1987, 1 caixa surpresa avulsa — sem kit com cartão/HD), eletrônicos,
+  foto CDN Shopify da The Camera Store (caixa), 0 SerpApi. EUA: Staples US$ 34,99 (conferido), Glazer's Camera US$ 34,95 (Shopify .js).
+  CA: The Camera Store C$ 53 e Riley Grae C$ 62 (Shopify .js; `checkDirect` não lê essas páginas). Walmart.ca C$ 51,99 só na busca web (não gravado).
+  Dica: lojas Shopify → `URL.js` dá preço e foto de graça.
