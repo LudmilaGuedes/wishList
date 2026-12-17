@@ -153,6 +153,7 @@ Ao fim de cada sessão, adicionar aqui um resumo curto (data, o que foi pedido, 
   EUA: e.l.f. oficial US$ 9 (conferido), Target US$ 9 (busca web). CA: e.l.f. oficial C$ 12 (conferido; ca.elfcosmetics.com).
   Abaixo de US$ 20 → regra nova: não gasta mais SerpApi, só conferência pelos links (os da e.l.f. funcionam no `checkDirect`).
 - Criada a categoria **Remédios** (`remedios`, em `src/db.js` CATEGORIES e `public/app.js` CATS).
-- Adicionado item 20: New-Skin Liquid Bandage 1 fl oz/30 mL (pincel, não spray), remédios, "Quero 2 unidades", foto Well.ca, 0 SerpApi.
+- Adicionado item 20: New-Skin Liquid Bandage 1 fl oz/30 mL (pincel, não spray), remédios, pacote com 1 (antes "quero 2"), foto Well.ca, 0 SerpApi.
   EUA: CVS US$ 9,39 (busca web; CVS/Walmart bloqueiam leitura). Walmart pacote com 2 US$ 16,59 (busca web, não gravado).
   CA: Well.ca C$ 9,29 (conferido), Walmart.ca C$ 7,97 (busca web).
+  Depois: EUA + Walmart US$ 5,97 e Target US$ 5,99 (pacote com 1, busca web; Target também bloqueia leitura).
