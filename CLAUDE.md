@@ -178,3 +178,4 @@ Ao fim de cada sessão, adicionar aqui um resumo curto (data, o que foi pedido, 
 - Item 24 (Hair Oil TJ's): foto trocada por recorte do rótulo, hospedado no próprio site (`public/img/trader-joes-hair-oil.jpg`,
   URL completa https://lista-de-compras-blond.vercel.app/img/...). Fotos muito altas/estreitas ficam pequenas no card (object-fit: contain);
   recortar com Python/PIL e salvar em `public/img/`. `image_url` só aceita URL com http(s).
+- Item 27 (Dewy Skin Serum TJ's): foto trocada (antes tinha mão segurando) por recorte da caixa, `public/img/trader-joes-dewy-skin-serum.jpg`. Padrão do site: foto só do produto, sem pessoa.
