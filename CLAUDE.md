@@ -179,3 +179,4 @@ Ao fim de cada sessão, adicionar aqui um resumo curto (data, o que foi pedido, 
   URL completa https://lista-de-compras-blond.vercel.app/img/...). Fotos muito altas/estreitas ficam pequenas no card (object-fit: contain);
   recortar com Python/PIL e salvar em `public/img/`. `image_url` só aceita URL com http(s).
 - Item 27 (Dewy Skin Serum TJ's): foto trocada (antes tinha mão segurando) por recorte da caixa, `public/img/trader-joes-dewy-skin-serum.jpg`. Padrão do site: foto só do produto, sem pessoa.
+- Item 13 (Tree Hut Vanilla): foto trocada por packshot oficial fundo branco (Raven-1x1Size-21.png, embalagem nova). Dica: `treehutshea.com/products/<slug>.js` lista todas as fotos.
