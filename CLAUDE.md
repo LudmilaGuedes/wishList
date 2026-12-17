@@ -178,5 +178,6 @@ Ao fim de cada sessão, adicionar aqui um resumo curto (data, o que foi pedido, 
 - Item 24 (Hair Oil TJ's): foto trocada por recorte do rótulo, hospedado no próprio site (`public/img/trader-joes-hair-oil.jpg`,
   URL completa https://lista-de-compras-blond.vercel.app/img/...). Fotos muito altas/estreitas ficam pequenas no card (object-fit: contain);
   recortar com Python/PIL e salvar em `public/img/`. `image_url` só aceita URL com http(s).
-- Item 27 (Dewy Skin Serum TJ's): foto trocada (antes tinha mão segurando) por caixa inteira recortada sobre fundo branco, `public/img/trader-joes-dewy-skin-serum-v2.jpg` (nome novo p/ não pegar cache). Padrão do site: foto só do produto, sem pessoa.
+- Item 27 (Dewy Skin Serum TJ's): foto trocada (antes tinha mão segurando) por caixa inteira recortada sobre fundo branco, `public/img/trader-joes-dewy-skin-serum-v4.jpg` (nome novo a cada troca p/ não pegar cache). Padrão do site: foto só do produto, sem pessoa.
 - Item 13 (Tree Hut Vanilla): foto trocada por packshot oficial fundo branco (Raven-1x1Size-21.png, embalagem nova). Dica: `treehutshea.com/products/<slug>.js` lista todas as fotos.
+- CSS das fotos (`public/styles.css` .photo img): agora `position:absolute; inset:11%` para a foto sempre caber inteira no quadro. Conferido no navegador.
