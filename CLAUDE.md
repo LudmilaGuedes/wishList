@@ -160,3 +160,6 @@ Ao fim de cada sessão, adicionar aqui um resumo curto (data, o que foi pedido, 
 - Adicionado item 21: L'Oréal Elvive 8 Second Wonder Water Lamellar Rinse-Out 6.8 fl oz/200 mL (UPC 071249408346, versão original), beleza, foto Ulta, 0 SerpApi.
   EUA: L'Oréal oficial US$ 10,99 e Ulta US$ 11,99 (conferidos); Walmart US$ 10,97 e Target US$ 11,59 (busca web).
   CA: Shoppers C$ 18,19 preço normal (busca web; promoções vistas de C$ 11,99 a 15,46). lorealparis.ca não mostra preço.
+- Adicionado item 22: L'Oréal EverPure Sulfate Free Glossing 5-Min Lamination Hair Mask 5.1 fl oz/150 mL (UPC 071249689677), beleza, foto Ulta, 0 SerpApi.
+  EUA: L'Oréal oficial e Ulta US$ 12,99 (conferidos); Walmart US$ 9,97 ("Mirror Shine Mask") e Target US$ 9,99 (busca web).
+  CA: não existe EverPure; equivalente "Hair Expertise Glycolic Gloss 5 Minute Lamination" 200 mL — Walmart.ca C$ 10,97 e Familiprix C$ 11,99 (busca web; Familiprix bloqueia, 403).
