@@ -92,8 +92,8 @@ main { padding-block: 34px 70px; display: grid; gap: 26px; }
 @media (prefers-reduced-motion: no-preference) {
   .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
 }
-.photo { margin: 12px 12px 0; border-radius: 18px; background: var(--photo-bg); aspect-ratio: 1 / 1; max-width: 100%; display: grid; place-items: center; overflow: hidden; }
-.photo img { width: 78%; height: 78%; object-fit: contain; mix-blend-mode: multiply; transition: transform .5s ease; }
+.photo { position: relative; margin: 12px 12px 0; border-radius: 18px; background: var(--photo-bg); aspect-ratio: 1 / 1; max-width: 100%; overflow: hidden; }
+.photo img { position: absolute; inset: 11%; width: 78%; height: 78%; object-fit: contain; mix-blend-mode: multiply; transition: transform .5s ease; }
 @media (prefers-reduced-motion: no-preference) { .card:hover .photo img { transform: scale(1.04); } }
 
 .card-body { padding: 22px 24px 20px; display: flex; flex-direction: column; gap: 4px; min-width: 0; }
