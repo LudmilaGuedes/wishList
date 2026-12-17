@@ -149,3 +149,6 @@ Ao fim de cada sessão, adicionar aqui um resumo curto (data, o que foi pedido, 
   foto CDN Shopify da The Camera Store (caixa), 0 SerpApi. EUA: Staples US$ 34,99 (conferido), Glazer's Camera US$ 34,95 (Shopify .js).
   CA: The Camera Store C$ 53 e Riley Grae C$ 62 (Shopify .js; `checkDirect` não lê essas páginas). Walmart.ca C$ 51,99 só na busca web (não gravado).
   Dica: lojas Shopify → `URL.js` dá preço e foto de graça.
+- Adicionado item 19: e.l.f. Humidity Hero Anti-Frizz Styling Spray (SKU 300276, 6.7 fl oz/200 mL, não o mini), beleza, foto CDN e.l.f., 0 SerpApi.
+  EUA: e.l.f. oficial US$ 9 (conferido), Target US$ 9 (busca web). CA: e.l.f. oficial C$ 12 (conferido; ca.elfcosmetics.com).
+  Abaixo de US$ 20 → regra nova: não gasta mais SerpApi, só conferência pelos links (os da e.l.f. funcionam no `checkDirect`).
