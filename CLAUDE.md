@@ -175,3 +175,6 @@ Ao fim de cada sessão, adicionar aqui um resumo curto (data, o que foi pedido, 
   EUA: US$ 5,99 aproximado (blogs), sem link. CA: "Não vende no Canadá".
 - Adicionado item 27: Trader Joe's Dewy Skin Serum (1 fl oz/28 g, niacinamida + hialurônico), beleza, lembrete (só loja física TJ's EUA),
   foto incidecoder (mostra a etiqueta da prateleira US$ 9,99), 0 SerpApi. CA: "Não vende no Canadá".
+- Item 24 (Hair Oil TJ's): foto trocada por recorte do rótulo, hospedado no próprio site (`public/img/trader-joes-hair-oil.jpg`,
+  URL completa https://lista-de-compras-blond.vercel.app/img/...). Fotos muito altas/estreitas ficam pequenas no card (object-fit: contain);
+  recortar com Python/PIL e salvar em `public/img/`. `image_url` só aceita URL com http(s).
