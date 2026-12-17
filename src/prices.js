@@ -191,6 +191,16 @@ async function searchItem(item, summary) {
 const AUTO_DAYS = Number(process.env.SERPAPI_AUTO_DAYS || 3);
 const RESERVE = Number(process.env.SERPAPI_RESERVE || 20);
 
+// Produto barato (menor preço abaixo de CHEAP_USD dólares): depois que o preço já é conhecido, não vale gastar
+// SerpApi para ver se baixou; só confere pelos links (grátis). Sem preço nos EUA, converte o do Canadá.
+const CHEAP_USD = Number(process.env.SERPAPI_MIN_USD || 20);
+function isCheap(prices, usdToCad) {
+  const min = rows => Math.min(...(rows || []).map(r => r.price).filter(p => typeof p === "number" && p > 0));
+  const us = min(prices.us);
+  const usd = Number.isFinite(us) ? us : min(prices.ca) / (usdToCad || 1.4);
+  return usd < CHEAP_USD;
+}
+
 // Consultas que ainda restam na conta da SerpApi. Perguntar isso é grátis (não gasta consulta).
 // Guarda a resposta por 10 minutos. null = não deu para saber.
 let leftCache = { at: 0, value: null };
@@ -238,6 +248,16 @@ async function refreshItem(item, { full = false, auto = false } = {}) {
   else if (pending > 0) { search = true; summary.reason = `${pending} loja(s) não puderam ser conferidas pelo link`; }
   else summary.reason = "todas as lojas conferidas pelo link";
 
+  // Barato e já com preço (já pesquisado, ou cadastrado com preço nos dois países): não gasta SerpApi de novo.
+  if (search && !full) {
+    const { us = [], ca = [] } = withPrices.prices;
+    const known = withPrices.searched_at || (us.length && ca.length);
+    if (known && isCheap(withPrices.prices, ((await db.getSetting("fx")) || {}).usdToCad)) {
+      search = false;
+      summary.reason = `produto abaixo de US$ ${CHEAP_USD}: conferido só pelos links (grátis)`;
+    }
+  }
+
   if (search && auto && !full) {
     const daysSince = withPrices.searched_at ? (Date.now() - new Date(withPrices.searched_at)) / 864e5 : Infinity;
     const left = await serpapiLeft();
@@ -281,4 +301,4 @@ async function refreshAll() {
   return out;
 }
 
-module.exports = { refreshItem, refreshFx, refreshAll, serpapiLeft, titleMatches, STORES };
+module.exports = { refreshItem, isCheap, refreshFx, refreshAll, serpapiLeft, titleMatches, STORES };

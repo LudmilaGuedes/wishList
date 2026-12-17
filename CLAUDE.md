@@ -139,3 +139,9 @@ Ao fim de cada sessão, adicionar aqui um resumo curto (data, o que foi pedido, 
   Obs.: chamada direta à API da adidas foi bloqueada pela permissão automática (anti-bot) — não insistir.
 - Adicionado item 17: Women's PUMA x HYROX Deviate NITRO 4 (314154-01, Intense Mint/Light Lavender — trocada a pedido, antes era rosa 312905-01), roupas, "Tamanho 7", foto CDN PUMA (conferida), 0 SerpApi.
   EUA: PUMA oficial US$ 180 (conferido). CA: PUMA oficial C$ 230 (conferido; a página CA 314154 existe, mas não aparece na busca).
+
+### 2026-12-17
+- Regra nova (pedido da usuária): produto **abaixo de US$ 20** (menor preço nos EUA; sem preço nos EUA, converte o do Canadá) só gasta SerpApi
+  na primeira vez, para descobrir o preço. Depois, só conferência grátis pelos links. Código: `isCheap` e `refreshItem` em `src/prices.js`;
+  limite ajustável por `SERPAPI_MIN_USD` (padrão 20). Vale para botões, atualização automática e `npm run update-prices`.
+  Exceção: busca completa (`?full=1`), usada só ao cadastrar item pelo formulário do site. Testado offline, 0 SerpApi.
