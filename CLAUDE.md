@@ -173,3 +173,5 @@ Ao fim de cada sessão, adicionar aqui um resumo curto (data, o que foi pedido, 
   Preço da variação: `/on/demandware.store/Sites-deciem-us-Site/en_US/Product-Variation?dwvar_100637_size=60ml&pid=100637` (CA: Sites-deciem-Site/en_CA).
 - Adicionado item 26: Trader Joe's Vanilla Lip Mask (0.7 oz/20 g), beleza, lembrete (só loja física TJ's EUA), foto incidecoder, 0 SerpApi.
   EUA: US$ 5,99 aproximado (blogs), sem link. CA: "Não vende no Canadá".
+- Adicionado item 27: Trader Joe's Dewy Skin Serum (1 fl oz/28 g, niacinamida + hialurônico), beleza, lembrete (só loja física TJ's EUA),
+  foto incidecoder (mostra a etiqueta da prateleira US$ 9,99), 0 SerpApi. CA: "Não vende no Canadá".
